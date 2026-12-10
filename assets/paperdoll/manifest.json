@@ -51,6 +51,71 @@
   "out": "#4f1b2d",
   "joint": "#37929b"
  },
+ "skins": {
+  "coral": {
+   "hi": "#f4a185",
+   "hi2": "#ffc7a9",
+   "mid": "#f06f4b",
+   "sh": "#d54943",
+   "deep": "#972e35",
+   "out": "#4f1b2d",
+   "joint": "#37929b"
+  },
+  "ocean": {
+   "hi": "#8cd3ff",
+   "hi2": "#c4ebff",
+   "mid": "#3d9be9",
+   "sh": "#246eb9",
+   "deep": "#184682",
+   "out": "#172042",
+   "joint": "#f5c24c"
+  },
+  "jade": {
+   "hi": "#9be8a8",
+   "hi2": "#ccf7cc",
+   "mid": "#46b877",
+   "sh": "#2c8a5a",
+   "deep": "#1b5940",
+   "out": "#14302a",
+   "joint": "#ff9e5e"
+  },
+  "royal": {
+   "hi": "#d4a6ff",
+   "hi2": "#edd1ff",
+   "mid": "#9b5de5",
+   "sh": "#7138b8",
+   "deep": "#4c1f80",
+   "out": "#271442",
+   "joint": "#4ce8d6"
+  },
+  "gold": {
+   "hi": "#ffe38f",
+   "hi2": "#fff3c4",
+   "mid": "#f4b942",
+   "sh": "#d18426",
+   "deep": "#944f16",
+   "out": "#452212",
+   "joint": "#45b8c9"
+  },
+  "obsidian": {
+   "hi": "#8a829c",
+   "hi2": "#b4adc4",
+   "mid": "#565066",
+   "sh": "#393447",
+   "deep": "#24202e",
+   "out": "#110e17",
+   "joint": "#ff5e3a"
+  },
+  "sakura": {
+   "hi": "#ffc4d8",
+   "hi2": "#ffe3ed",
+   "mid": "#f78fb3",
+   "sh": "#d95b8a",
+   "deep": "#9c335e",
+   "out": "#47172e",
+   "joint": "#6be0d6"
+  }
+ },
  "animations": {
   "idle": {
    "fps": 6,
