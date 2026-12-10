@@ -1,0 +1,2346 @@
+{
+ "pivots": {
+  "shell": [
+   24,
+   41
+  ],
+  "body": [
+   32,
+   40
+  ],
+  "eyes": [
+   38,
+   33
+  ],
+  "leg_back": [
+   25,
+   45
+  ],
+  "leg_mid": [
+   28,
+   45
+  ],
+  "leg_front": [
+   43,
+   44
+  ],
+  "small_claw": [
+   35,
+   46
+  ],
+  "big_arm": [
+   43,
+   40
+  ],
+  "big_claw": [
+   47,
+   38
+  ],
+  "hat": [
+   35,
+   22
+  ],
+  "hatBaseOffsetY": 2
+ },
+ "sourceSkinPalette": {
+  "hi": "#f4a185",
+  "hi2": "#ffc7a9",
+  "mid": "#f06f4b",
+  "sh": "#d54943",
+  "deep": "#972e35",
+  "out": "#4f1b2d",
+  "joint": "#37929b"
+ },
+ "animations": {
+  "idle": {
+   "fps": 6,
+   "loop": true,
+   "frames": [
+    {
+     "body": [
+      0,
+      0,
+      0
+     ],
+     "shell": [
+      0,
+      0,
+      0
+     ],
+     "eyes": [
+      0,
+      0,
+      0,
+      "normal"
+     ],
+     "hat": [
+      0,
+      0,
+      0
+     ],
+     "big_claw": [
+      0,
+      0,
+      0,
+      "open"
+     ],
+     "small_claw": [
+      0,
+      0,
+      0
+     ],
+     "leg_back": [
+      0,
+      0,
+      0
+     ],
+     "leg_mid": [
+      0,
+      0,
+      0
+     ],
+     "leg_front": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "body": [
+      0,
+      1,
+      0
+     ],
+     "shell": [
+      0,
+      1,
+      -2
+     ],
+     "eyes": [
+      0,
+      1,
+      0,
+      "normal"
+     ],
+     "hat": [
+      0,
+      1,
+      0
+     ],
+     "big_claw": [
+      0,
+      1,
+      3,
+      "open"
+     ],
+     "small_claw": [
+      0,
+      1,
+      0
+     ],
+     "leg_back": [
+      0,
+      0,
+      0
+     ],
+     "leg_mid": [
+      0,
+      0,
+      0
+     ],
+     "leg_front": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "body": [
+      0,
+      1,
+      0
+     ],
+     "shell": [
+      0,
+      1,
+      -2
+     ],
+     "eyes": [
+      0,
+      1,
+      0,
+      "blink"
+     ],
+     "hat": [
+      0,
+      1,
+      0
+     ],
+     "big_claw": [
+      0,
+      0,
+      0,
+      "open"
+     ],
+     "small_claw": [
+      0,
+      1,
+      0
+     ],
+     "leg_back": [
+      0,
+      0,
+      0
+     ],
+     "leg_mid": [
+      0,
+      0,
+      0
+     ],
+     "leg_front": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "body": [
+      0,
+      0,
+      0
+     ],
+     "shell": [
+      0,
+      0,
+      2
+     ],
+     "eyes": [
+      0,
+      0,
+      0,
+      "normal"
+     ],
+     "hat": [
+      0,
+      0,
+      0
+     ],
+     "big_claw": [
+      0,
+      -1,
+      -3,
+      "open"
+     ],
+     "small_claw": [
+      0,
+      0,
+      0
+     ],
+     "leg_back": [
+      0,
+      0,
+      0
+     ],
+     "leg_mid": [
+      0,
+      0,
+      0
+     ],
+     "leg_front": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "walk": {
+   "fps": 10,
+   "loop": true,
+   "frames": [
+    {
+     "body": [
+      0,
+      0,
+      0
+     ],
+     "shell": [
+      0,
+      0,
+      -3
+     ],
+     "eyes": [
+      0,
+      0,
+      0,
+      "normal"
+     ],
+     "hat": [
+      0,
+      0,
+      -2
+     ],
+     "big_claw": [
+      0,
+      0,
+      3,
+      "open"
+     ],
+     "small_claw": [
+      1,
+      -1,
+      -6
+     ],
+     "leg_back": [
+      2,
+      -2,
+      -14
+     ],
+     "leg_mid": [
+      -1,
+      0,
+      8
+     ],
+     "leg_front": [
+      2,
+      -2,
+      -12
+     ]
+    },
+    {
+     "body": [
+      0,
+      -1,
+      0
+     ],
+     "shell": [
+      0,
+      -1,
+      0
+     ],
+     "eyes": [
+      0,
+      -1,
+      0,
+      "normal"
+     ],
+     "hat": [
+      0,
+      -1,
+      0
+     ],
+     "big_claw": [
+      0,
+      -1,
+      0,
+      "open"
+     ],
+     "small_claw": [
+      0,
+      0,
+      0
+     ],
+     "leg_back": [
+      1,
+      0,
+      -5
+     ],
+     "leg_mid": [
+      0,
+      -1,
+      0
+     ],
+     "leg_front": [
+      1,
+      0,
+      -5
+     ]
+    },
+    {
+     "body": [
+      0,
+      0,
+      0
+     ],
+     "shell": [
+      0,
+      0,
+      3
+     ],
+     "eyes": [
+      0,
+      0,
+      0,
+      "normal"
+     ],
+     "hat": [
+      0,
+      0,
+      2
+     ],
+     "big_claw": [
+      0,
+      0,
+      -4,
+      "open"
+     ],
+     "small_claw": [
+      -1,
+      0,
+      6
+     ],
+     "leg_back": [
+      -2,
+      0,
+      12
+     ],
+     "leg_mid": [
+      2,
+      -2,
+      -14
+     ],
+     "leg_front": [
+      -2,
+      0,
+      10
+     ]
+    },
+    {
+     "body": [
+      0,
+      1,
+      0
+     ],
+     "shell": [
+      0,
+      1,
+      2
+     ],
+     "eyes": [
+      0,
+      1,
+      0,
+      "normal"
+     ],
+     "hat": [
+      0,
+      1,
+      2
+     ],
+     "big_claw": [
+      0,
+      1,
+      -2,
+      "open"
+     ],
+     "small_claw": [
+      -1,
+      1,
+      4
+     ],
+     "leg_back": [
+      -1,
+      -1,
+      6
+     ],
+     "leg_mid": [
+      1,
+      0,
+      -6
+     ],
+     "leg_front": [
+      -1,
+      -1,
+      6
+     ]
+    },
+    {
+     "body": [
+      0,
+      -1,
+      0
+     ],
+     "shell": [
+      0,
+      -1,
+      -2
+     ],
+     "eyes": [
+      0,
+      -1,
+      0,
+      "normal"
+     ],
+     "hat": [
+      0,
+      -1,
+      -2
+     ],
+     "big_claw": [
+      1,
+      -1,
+      4,
+      "open"
+     ],
+     "small_claw": [
+      1,
+      -1,
+      -5
+     ],
+     "leg_back": [
+      1,
+      -2,
+      -10
+     ],
+     "leg_mid": [
+      -2,
+      0,
+      12
+     ],
+     "leg_front": [
+      2,
+      -2,
+      -10
+     ]
+    },
+    {
+     "body": [
+      0,
+      0,
+      0
+     ],
+     "shell": [
+      0,
+      0,
+      0
+     ],
+     "eyes": [
+      0,
+      0,
+      0,
+      "normal"
+     ],
+     "hat": [
+      0,
+      0,
+      0
+     ],
+     "big_claw": [
+      0,
+      0,
+      1,
+      "open"
+     ],
+     "small_claw": [
+      0,
+      0,
+      0
+     ],
+     "leg_back": [
+      0,
+      0,
+      0
+     ],
+     "leg_mid": [
+      -1,
+      -1,
+      4
+     ],
+     "leg_front": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "run": {
+   "fps": 14,
+   "loop": true,
+   "frames": [
+    {
+     "body": [
+      2,
+      -1,
+      6
+     ],
+     "shell": [
+      1,
+      -1,
+      -6
+     ],
+     "eyes": [
+      2,
+      -1,
+      5,
+      "angry"
+     ],
+     "hat": [
+      2,
+      -1,
+      6
+     ],
+     "big_claw": [
+      3,
+      -2,
+      10,
+      "open"
+     ],
+     "small_claw": [
+      3,
+      -2,
+      -14
+     ],
+     "leg_back": [
+      3,
+      -3,
+      -22
+     ],
+     "leg_mid": [
+      -3,
+      0,
+      18
+     ],
+     "leg_front": [
+      3,
+      -3,
+      -20
+     ],
+     "vfx_back": "dust"
+    },
+    {
+     "body": [
+      2,
+      -2,
+      8
+     ],
+     "shell": [
+      1,
+      -2,
+      -3
+     ],
+     "eyes": [
+      2,
+      -2,
+      6,
+      "angry"
+     ],
+     "hat": [
+      1,
+      -2,
+      4
+     ],
+     "big_claw": [
+      3,
+      -3,
+      14,
+      "open"
+     ],
+     "small_claw": [
+      1,
+      -1,
+      -5
+     ],
+     "leg_back": [
+      0,
+      -1,
+      -4
+     ],
+     "leg_mid": [
+      0,
+      -2,
+      -2
+     ],
+     "leg_front": [
+      1,
+      -1,
+      -6
+     ]
+    },
+    {
+     "body": [
+      2,
+      0,
+      6
+     ],
+     "shell": [
+      1,
+      0,
+      5
+     ],
+     "eyes": [
+      2,
+      0,
+      5,
+      "angry"
+     ],
+     "hat": [
+      2,
+      0,
+      8
+     ],
+     "big_claw": [
+      2,
+      -1,
+      6,
+      "open"
+     ],
+     "small_claw": [
+      -2,
+      0,
+      12
+     ],
+     "leg_back": [
+      -3,
+      0,
+      20
+     ],
+     "leg_mid": [
+      3,
+      -3,
+      -22
+     ],
+     "leg_front": [
+      -3,
+      0,
+      18
+     ]
+    },
+    {
+     "body": [
+      2,
+      -1,
+      8
+     ],
+     "shell": [
+      1,
+      -1,
+      2
+     ],
+     "eyes": [
+      2,
+      -1,
+      6,
+      "angry"
+     ],
+     "hat": [
+      2,
+      -2,
+      6
+     ],
+     "big_claw": [
+      3,
+      -2,
+      12,
+      "open"
+     ],
+     "small_claw": [
+      0,
+      -2,
+      0
+     ],
+     "leg_back": [
+      -1,
+      -2,
+      8
+     ],
+     "leg_mid": [
+      1,
+      -1,
+      -8
+     ],
+     "leg_front": [
+      -1,
+      -2,
+      8
+     ],
+     "vfx_back": "dust"
+    },
+    {
+     "body": [
+      2,
+      -2,
+      6
+     ],
+     "shell": [
+      1,
+      -2,
+      -6
+     ],
+     "eyes": [
+      2,
+      -2,
+      5,
+      "angry"
+     ],
+     "hat": [
+      1,
+      -2,
+      4
+     ],
+     "big_claw": [
+      4,
+      -2,
+      15,
+      "open"
+     ],
+     "small_claw": [
+      2,
+      -2,
+      -12
+     ],
+     "leg_back": [
+      3,
+      -3,
+      -20
+     ],
+     "leg_mid": [
+      -2,
+      0,
+      16
+     ],
+     "leg_front": [
+      3,
+      -2,
+      -18
+     ]
+    },
+    {
+     "body": [
+      1,
+      0,
+      4
+     ],
+     "shell": [
+      1,
+      0,
+      -2
+     ],
+     "eyes": [
+      1,
+      0,
+      4,
+      "angry"
+     ],
+     "hat": [
+      1,
+      0,
+      4
+     ],
+     "big_claw": [
+      2,
+      0,
+      8,
+      "open"
+     ],
+     "small_claw": [
+      0,
+      0,
+      -4
+     ],
+     "leg_back": [
+      1,
+      -1,
+      -6
+     ],
+     "leg_mid": [
+      -1,
+      -1,
+      6
+     ],
+     "leg_front": [
+      1,
+      -1,
+      -6
+     ]
+    }
+   ]
+  },
+  "attack": {
+   "fps": 14,
+   "loop": false,
+   "hitFrame": 3,
+   "frames": [
+    {
+     "body": [
+      -1,
+      0,
+      -4
+     ],
+     "shell": [
+      -1,
+      0,
+      -4
+     ],
+     "eyes": [
+      -1,
+      0,
+      -3,
+      "angry"
+     ],
+     "hat": [
+      -1,
+      0,
+      -4
+     ],
+     "big_claw": [
+      -2,
+      -2,
+      -18,
+      "open"
+     ],
+     "small_claw": [
+      -1,
+      0,
+      5
+     ],
+     "leg_back": [
+      -1,
+      0,
+      4
+     ],
+     "leg_mid": [
+      -1,
+      0,
+      4
+     ],
+     "leg_front": [
+      -1,
+      -1,
+      -6
+     ]
+    },
+    {
+     "body": [
+      -2,
+      -1,
+      -7
+     ],
+     "shell": [
+      -2,
+      0,
+      -6
+     ],
+     "eyes": [
+      -2,
+      -1,
+      -5,
+      "angry"
+     ],
+     "hat": [
+      -2,
+      -1,
+      -7
+     ],
+     "big_claw": [
+      -3,
+      -4,
+      -30,
+      "open"
+     ],
+     "small_claw": [
+      -2,
+      -1,
+      10
+     ],
+     "leg_back": [
+      -1,
+      0,
+      8
+     ],
+     "leg_mid": [
+      -1,
+      0,
+      6
+     ],
+     "leg_front": [
+      -1,
+      -2,
+      -14
+     ]
+    },
+    {
+     "body": [
+      3,
+      -1,
+      8
+     ],
+     "shell": [
+      2,
+      0,
+      5
+     ],
+     "eyes": [
+      3,
+      -1,
+      6,
+      "angry"
+     ],
+     "hat": [
+      3,
+      -1,
+      8
+     ],
+     "big_claw": [
+      5,
+      -1,
+      16,
+      "open"
+     ],
+     "small_claw": [
+      3,
+      -1,
+      -12
+     ],
+     "leg_back": [
+      1,
+      -1,
+      -10
+     ],
+     "leg_mid": [
+      2,
+      0,
+      -10
+     ],
+     "leg_front": [
+      3,
+      -1,
+      -12
+     ],
+     "vfx_back": "dust"
+    },
+    {
+     "body": [
+      4,
+      0,
+      10
+     ],
+     "shell": [
+      3,
+      0,
+      6
+     ],
+     "eyes": [
+      4,
+      0,
+      8,
+      "angry"
+     ],
+     "hat": [
+      4,
+      0,
+      10
+     ],
+     "big_claw": [
+      6,
+      1,
+      24,
+      "snap"
+     ],
+     "small_claw": [
+      4,
+      0,
+      -16
+     ],
+     "leg_back": [
+      2,
+      0,
+      -14
+     ],
+     "leg_mid": [
+      2,
+      0,
+      -12
+     ],
+     "leg_front": [
+      3,
+      0,
+      -10
+     ],
+     "vfx_front": "snap_spark"
+    },
+    {
+     "body": [
+      2,
+      0,
+      5
+     ],
+     "shell": [
+      2,
+      0,
+      3
+     ],
+     "eyes": [
+      2,
+      0,
+      4,
+      "angry"
+     ],
+     "hat": [
+      2,
+      0,
+      5
+     ],
+     "big_claw": [
+      4,
+      1,
+      18,
+      "snap"
+     ],
+     "small_claw": [
+      2,
+      0,
+      -8
+     ],
+     "leg_back": [
+      1,
+      0,
+      -6
+     ],
+     "leg_mid": [
+      1,
+      0,
+      -5
+     ],
+     "leg_front": [
+      2,
+      0,
+      -5
+     ]
+    },
+    {
+     "body": [
+      0,
+      0,
+      0
+     ],
+     "shell": [
+      0,
+      0,
+      0
+     ],
+     "eyes": [
+      0,
+      0,
+      0,
+      "normal"
+     ],
+     "hat": [
+      0,
+      0,
+      0
+     ],
+     "big_claw": [
+      1,
+      0,
+      4,
+      "open"
+     ],
+     "small_claw": [
+      0,
+      0,
+      0
+     ],
+     "leg_back": [
+      0,
+      0,
+      0
+     ],
+     "leg_mid": [
+      0,
+      0,
+      0
+     ],
+     "leg_front": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "jump": {
+   "fps": 12,
+   "loop": false,
+   "frames": [
+    {
+     "body": [
+      0,
+      2,
+      0
+     ],
+     "shell": [
+      0,
+      2,
+      -4
+     ],
+     "eyes": [
+      0,
+      3,
+      0,
+      "blink"
+     ],
+     "hat": [
+      0,
+      3,
+      0
+     ],
+     "big_claw": [
+      0,
+      3,
+      10,
+      "open"
+     ],
+     "small_claw": [
+      0,
+      2,
+      6
+     ],
+     "leg_back": [
+      -1,
+      1,
+      12
+     ],
+     "leg_mid": [
+      0,
+      1,
+      8
+     ],
+     "leg_front": [
+      1,
+      1,
+      -12
+     ],
+     "shadowScale": 1.15
+    },
+    {
+     "body": [
+      0,
+      -5,
+      -4
+     ],
+     "shell": [
+      0,
+      -5,
+      4
+     ],
+     "eyes": [
+      0,
+      -6,
+      0,
+      "normal"
+     ],
+     "hat": [
+      0,
+      -5,
+      -2
+     ],
+     "big_claw": [
+      0,
+      -6,
+      -15,
+      "open"
+     ],
+     "small_claw": [
+      0,
+      -4,
+      12
+     ],
+     "leg_back": [
+      1,
+      -4,
+      -18
+     ],
+     "leg_mid": [
+      0,
+      -4,
+      -10
+     ],
+     "leg_front": [
+      -1,
+      -4,
+      18
+     ],
+     "shadowScale": 0.72,
+     "vfx_back": "dust"
+    },
+    {
+     "body": [
+      0,
+      -10,
+      -2
+     ],
+     "shell": [
+      0,
+      -10,
+      6
+     ],
+     "eyes": [
+      0,
+      -10,
+      0,
+      "normal"
+     ],
+     "hat": [
+      0,
+      -11,
+      -4
+     ],
+     "big_claw": [
+      0,
+      -11,
+      -20,
+      "open"
+     ],
+     "small_claw": [
+      0,
+      -9,
+      16
+     ],
+     "leg_back": [
+      1,
+      -9,
+      -22
+     ],
+     "leg_mid": [
+      0,
+      -9,
+      -12
+     ],
+     "leg_front": [
+      -1,
+      -9,
+      22
+     ],
+     "shadowScale": 0.5
+    },
+    {
+     "body": [
+      0,
+      -9,
+      2
+     ],
+     "shell": [
+      0,
+      -9,
+      3
+     ],
+     "eyes": [
+      0,
+      -9,
+      0,
+      "normal"
+     ],
+     "hat": [
+      0,
+      -10,
+      0
+     ],
+     "big_claw": [
+      0,
+      -10,
+      -12,
+      "open"
+     ],
+     "small_claw": [
+      0,
+      -8,
+      12
+     ],
+     "leg_back": [
+      1,
+      -8,
+      -16
+     ],
+     "leg_mid": [
+      0,
+      -8,
+      -8
+     ],
+     "leg_front": [
+      -1,
+      -8,
+      16
+     ],
+     "shadowScale": 0.54
+    },
+    {
+     "body": [
+      0,
+      -4,
+      4
+     ],
+     "shell": [
+      0,
+      -4,
+      -3
+     ],
+     "eyes": [
+      0,
+      -4,
+      0,
+      "normal"
+     ],
+     "hat": [
+      0,
+      -5,
+      4
+     ],
+     "big_claw": [
+      0,
+      -5,
+      5,
+      "open"
+     ],
+     "small_claw": [
+      0,
+      -4,
+      6
+     ],
+     "leg_back": [
+      0,
+      -3,
+      -8
+     ],
+     "leg_mid": [
+      0,
+      -3,
+      -4
+     ],
+     "leg_front": [
+      0,
+      -3,
+      8
+     ],
+     "shadowScale": 0.78
+    },
+    {
+     "body": [
+      0,
+      2,
+      0
+     ],
+     "shell": [
+      0,
+      2,
+      -5
+     ],
+     "eyes": [
+      0,
+      2,
+      0,
+      "blink"
+     ],
+     "hat": [
+      0,
+      3,
+      2
+     ],
+     "big_claw": [
+      0,
+      2,
+      8,
+      "open"
+     ],
+     "small_claw": [
+      0,
+      1,
+      6
+     ],
+     "leg_back": [
+      -1,
+      1,
+      10
+     ],
+     "leg_mid": [
+      0,
+      1,
+      6
+     ],
+     "leg_front": [
+      1,
+      1,
+      -10
+     ],
+     "shadowScale": 1.15,
+     "vfx_back": "dust"
+    }
+   ]
+  },
+  "guard": {
+   "fps": 10,
+   "loop": true,
+   "holdFromFrame": 3,
+   "frames": [
+    {
+     "body": [
+      -1,
+      1,
+      -3
+     ],
+     "shell": [
+      0,
+      1,
+      2
+     ],
+     "eyes": [
+      -1,
+      2,
+      0,
+      "blink"
+     ],
+     "hat": [
+      -1,
+      2,
+      -2
+     ],
+     "big_claw": [
+      -2,
+      1,
+      -12,
+      "open"
+     ],
+     "small_claw": [
+      -1,
+      1,
+      6
+     ],
+     "leg_back": [
+      1,
+      0,
+      -10
+     ],
+     "leg_mid": [
+      0,
+      0,
+      -6
+     ],
+     "leg_front": [
+      -2,
+      0,
+      12
+     ]
+    },
+    {
+     "body": [
+      -5,
+      3,
+      -6
+     ],
+     "shell": [
+      2,
+      3,
+      4
+     ],
+     "eyes": [
+      -5,
+      6,
+      0,
+      "blink"
+     ],
+     "hat": [
+      -6,
+      6,
+      -8
+     ],
+     "big_claw": [
+      -9,
+      4,
+      -22,
+      "snap"
+     ],
+     "small_claw": [
+      -6,
+      2,
+      14
+     ],
+     "leg_back": [
+      3,
+      -2,
+      -24
+     ],
+     "leg_mid": [
+      -2,
+      -2,
+      -18
+     ],
+     "leg_front": [
+      -5,
+      -2,
+      24
+     ]
+    },
+    {
+     "body": [
+      -10,
+      4,
+      -8
+     ],
+     "shell": [
+      5,
+      5,
+      5
+     ],
+     "eyes": [
+      -11,
+      9,
+      0,
+      "blink"
+     ],
+     "hat": [
+      -12,
+      10,
+      -12
+     ],
+     "big_claw": [
+      -17,
+      6,
+      -18,
+      "snap"
+     ],
+     "small_claw": null,
+     "leg_back": null,
+     "leg_mid": null,
+     "leg_front": null,
+     "hideArm": true
+    },
+    {
+     "body": null,
+     "shell": [
+      8,
+      6,
+      6
+     ],
+     "eyes": null,
+     "hat": [
+      -14,
+      14,
+      -10
+     ],
+     "big_claw": [
+      -21,
+      11,
+      -10,
+      "snap"
+     ],
+     "small_claw": null,
+     "leg_back": null,
+     "leg_mid": null,
+     "leg_front": null,
+     "hideArm": true,
+     "vfx_front": "guard_glint"
+    },
+    {
+     "body": null,
+     "shell": [
+      8,
+      6,
+      6
+     ],
+     "eyes": null,
+     "hat": [
+      -14,
+      14,
+      -10
+     ],
+     "big_claw": [
+      -21,
+      11,
+      -10,
+      "snap"
+     ],
+     "small_claw": null,
+     "leg_back": null,
+     "leg_mid": null,
+     "leg_front": null,
+     "hideArm": true
+    },
+    {
+     "body": null,
+     "shell": [
+      8,
+      7,
+      5
+     ],
+     "eyes": null,
+     "hat": [
+      -14,
+      15,
+      -10
+     ],
+     "big_claw": [
+      -21,
+      12,
+      -10,
+      "snap"
+     ],
+     "small_claw": null,
+     "leg_back": null,
+     "leg_mid": null,
+     "leg_front": null,
+     "hideArm": true,
+     "vfx_front": "guard_glint"
+    }
+   ]
+  },
+  "hurt": {
+   "fps": 12,
+   "loop": false,
+   "frames": [
+    {
+     "body": [
+      -3,
+      -2,
+      -10
+     ],
+     "shell": [
+      -3,
+      -2,
+      -12
+     ],
+     "eyes": [
+      -3,
+      -2,
+      -10,
+      "hurt"
+     ],
+     "hat": [
+      -4,
+      -4,
+      -14
+     ],
+     "big_claw": [
+      -4,
+      -3,
+      -20,
+      "open"
+     ],
+     "small_claw": [
+      -3,
+      -2,
+      16
+     ],
+     "leg_back": [
+      -3,
+      -2,
+      18
+     ],
+     "leg_mid": [
+      -2,
+      -2,
+      14
+     ],
+     "leg_front": [
+      -2,
+      -2,
+      -18
+     ],
+     "flash": "white"
+    },
+    {
+     "body": [
+      -4,
+      0,
+      -12
+     ],
+     "shell": [
+      -4,
+      0,
+      -14
+     ],
+     "eyes": [
+      -4,
+      0,
+      -12,
+      "hurt"
+     ],
+     "hat": [
+      -5,
+      -2,
+      -18
+     ],
+     "big_claw": [
+      -5,
+      -1,
+      -24,
+      "open"
+     ],
+     "small_claw": [
+      -4,
+      0,
+      20
+     ],
+     "leg_back": [
+      -3,
+      0,
+      22
+     ],
+     "leg_mid": [
+      -3,
+      -1,
+      16
+     ],
+     "leg_front": [
+      -2,
+      -1,
+      -22
+     ],
+     "flash": "red"
+    },
+    {
+     "body": [
+      -2,
+      1,
+      -6
+     ],
+     "shell": [
+      -2,
+      1,
+      -6
+     ],
+     "eyes": [
+      -2,
+      1,
+      -6,
+      "hurt"
+     ],
+     "hat": [
+      -2,
+      0,
+      -8
+     ],
+     "big_claw": [
+      -2,
+      1,
+      -10,
+      "open"
+     ],
+     "small_claw": [
+      -2,
+      1,
+      8
+     ],
+     "leg_back": [
+      -1,
+      0,
+      8
+     ],
+     "leg_mid": [
+      -1,
+      0,
+      6
+     ],
+     "leg_front": [
+      -1,
+      0,
+      -8
+     ]
+    },
+    {
+     "body": [
+      -1,
+      0,
+      -2
+     ],
+     "shell": [
+      -1,
+      0,
+      -2
+     ],
+     "eyes": [
+      -1,
+      0,
+      -2,
+      "blink"
+     ],
+     "hat": [
+      -1,
+      0,
+      -2
+     ],
+     "big_claw": [
+      -1,
+      0,
+      -3,
+      "open"
+     ],
+     "small_claw": [
+      -1,
+      0,
+      2
+     ],
+     "leg_back": [
+      0,
+      0,
+      2
+     ],
+     "leg_mid": [
+      0,
+      0,
+      2
+     ],
+     "leg_front": [
+      0,
+      0,
+      -2
+     ]
+    }
+   ]
+  },
+  "death": {
+   "fps": 8,
+   "loop": false,
+   "frames": [
+    {
+     "body": [
+      -3,
+      -3,
+      -14
+     ],
+     "shell": [
+      -3,
+      -3,
+      -16
+     ],
+     "eyes": [
+      -3,
+      -3,
+      -14,
+      "hurt"
+     ],
+     "hat": [
+      -4,
+      -6,
+      -18
+     ],
+     "big_claw": [
+      -4,
+      -4,
+      -26,
+      "open"
+     ],
+     "small_claw": [
+      -3,
+      -3,
+      20
+     ],
+     "leg_back": [
+      -3,
+      -3,
+      24
+     ],
+     "leg_mid": [
+      -2,
+      -3,
+      20
+     ],
+     "leg_front": [
+      -2,
+      -3,
+      -24
+     ],
+     "flash": "white"
+    },
+    {
+     "body": [
+      -4,
+      -1,
+      -22
+     ],
+     "shell": [
+      -4,
+      -1,
+      -22
+     ],
+     "eyes": [
+      -4,
+      0,
+      -20,
+      "dead"
+     ],
+     "hat": [
+      -6,
+      -3,
+      -28
+     ],
+     "big_claw": [
+      -5,
+      1,
+      -34,
+      "open"
+     ],
+     "small_claw": [
+      -4,
+      0,
+      28
+     ],
+     "leg_back": [
+      -3,
+      -1,
+      32
+     ],
+     "leg_mid": [
+      -2,
+      -1,
+      28
+     ],
+     "leg_front": [
+      -2,
+      -1,
+      -30
+     ]
+    },
+    {
+     "body": [
+      -3,
+      3,
+      -30
+     ],
+     "shell": [
+      -2,
+      3,
+      -28
+     ],
+     "eyes": [
+      -3,
+      5,
+      -28,
+      "dead"
+     ],
+     "hat": [
+      -6,
+      7,
+      -34
+     ],
+     "big_claw": [
+      -2,
+      6,
+      32,
+      "open"
+     ],
+     "small_claw": [
+      -2,
+      3,
+      36
+     ],
+     "leg_back": [
+      -1,
+      2,
+      42
+     ],
+     "leg_mid": [
+      -1,
+      2,
+      36
+     ],
+     "leg_front": [
+      -1,
+      2,
+      -38
+     ]
+    },
+    {
+     "body": [
+      -2,
+      6,
+      -35
+     ],
+     "shell": [
+      -1,
+      6,
+      -32
+     ],
+     "eyes": [
+      -2,
+      8,
+      -32,
+      "dead"
+     ],
+     "hat": [
+      -6,
+      12,
+      -38
+     ],
+     "big_claw": [
+      0,
+      10,
+      48,
+      "open"
+     ],
+     "small_claw": [
+      0,
+      5,
+      42
+     ],
+     "leg_back": [
+      0,
+      3,
+      50
+     ],
+     "leg_mid": [
+      0,
+      3,
+      44
+     ],
+     "leg_front": [
+      0,
+      3,
+      -44
+     ],
+     "vfx_back": "dust"
+    },
+    {
+     "body": [
+      -2,
+      7,
+      -36
+     ],
+     "shell": [
+      -1,
+      7,
+      -34
+     ],
+     "eyes": [
+      -2,
+      9,
+      -34,
+      "dead"
+     ],
+     "hat": [
+      -7,
+      14,
+      -42
+     ],
+     "big_claw": [
+      1,
+      11,
+      52,
+      "open"
+     ],
+     "small_claw": [
+      1,
+      6,
+      46
+     ],
+     "leg_back": [
+      1,
+      3,
+      54
+     ],
+     "leg_mid": [
+      1,
+      3,
+      48
+     ],
+     "leg_front": [
+      1,
+      3,
+      -48
+     ],
+     "vfx_front": "dizzy_stars"
+    },
+    {
+     "body": [
+      -2,
+      7,
+      -36
+     ],
+     "shell": [
+      -1,
+      7,
+      -34
+     ],
+     "eyes": [
+      -2,
+      10,
+      -34,
+      "dead"
+     ],
+     "hat": [
+      -7,
+      14,
+      -42
+     ],
+     "big_claw": [
+      1,
+      11,
+      54,
+      "open"
+     ],
+     "small_claw": [
+      1,
+      6,
+      46
+     ],
+     "leg_back": [
+      1,
+      3,
+      54
+     ],
+     "leg_mid": [
+      1,
+      3,
+      48
+     ],
+     "leg_front": [
+      1,
+      3,
+      -48
+     ]
+    }
+   ]
+  }
+ },
+ "core": {
+  "body": "parts/body/carapace.png",
+  "leg_back": "parts/legs/leg_back.png",
+  "leg_mid": "parts/legs/leg_mid.png",
+  "leg_front": "parts/legs/leg_front.png",
+  "small_claw": "parts/claws/small_claw.png",
+  "big_arm": "parts/claws/big_arm.png"
+ },
+ "eyes": {
+  "normal": "parts/eyes/normal.png",
+  "blink": "parts/eyes/blink.png",
+  "angry": "parts/eyes/angry.png",
+  "hurt": "parts/eyes/hurt.png",
+  "dead": "parts/eyes/dead.png"
+ },
+ "vfx": {
+  "snap_spark": "parts/vfx/snap_spark.png",
+  "dust": "parts/vfx/dust.png",
+  "guard_glint": "parts/vfx/guard_glint.png",
+  "dizzy_stars": "parts/vfx/dizzy_stars.png"
+ },
+ "shells": {
+  "classic_conch": {
+   "file": "parts/shells/classic_conch.png",
+   "icon": "icons/shells/classic_conch.png"
+  },
+  "spiky_murex": {
+   "file": "parts/shells/spiky_murex.png",
+   "icon": "icons/shells/spiky_murex.png"
+  },
+  "golden_nautilus": {
+   "file": "parts/shells/golden_nautilus.png",
+   "icon": "icons/shells/golden_nautilus.png"
+  },
+  "crystal_shell": {
+   "file": "parts/shells/crystal_shell.png",
+   "icon": "icons/shells/crystal_shell.png"
+  },
+  "soda_can": {
+   "file": "parts/shells/soda_can.png",
+   "icon": "icons/shells/soda_can.png"
+  },
+  "treasure_chest": {
+   "file": "parts/shells/treasure_chest.png",
+   "icon": "icons/shells/treasure_chest.png"
+  },
+  "turban": {
+   "file": "parts/shells/turban.png",
+   "icon": "icons/shells/turban.png"
+  },
+  "bottle": {
+   "file": "parts/shells/bottle.png",
+   "icon": "icons/shells/bottle.png"
+  },
+  "cap": {
+   "file": "parts/shells/cap.png",
+   "icon": "icons/shells/cap.png"
+  },
+  "car": {
+   "file": "parts/shells/car.png",
+   "icon": "icons/shells/car.png"
+  },
+  "skull": {
+   "file": "parts/shells/skull.png",
+   "icon": "icons/shells/skull.png"
+  },
+  "crown": {
+   "file": "parts/shells/crown.png",
+   "icon": "icons/shells/crown.png"
+  }
+ },
+ "hats": {
+  "pirate_hat": {
+   "file": "parts/hats/pirate_hat.png",
+   "icon": "icons/hats/pirate_hat.png"
+  },
+  "straw_hat": {
+   "file": "parts/hats/straw_hat.png",
+   "icon": "icons/hats/straw_hat.png"
+  },
+  "crown": {
+   "file": "parts/hats/crown.png",
+   "icon": "icons/hats/crown.png"
+  },
+  "viking_helm": {
+   "file": "parts/hats/viking_helm.png",
+   "icon": "icons/hats/viking_helm.png"
+  },
+  "wizard_hat": {
+   "file": "parts/hats/wizard_hat.png",
+   "icon": "icons/hats/wizard_hat.png"
+  },
+  "sprout_leaf": {
+   "file": "parts/hats/sprout_leaf.png",
+   "icon": "icons/hats/sprout_leaf.png"
+  }
+ },
+ "accessories": {
+  "marble": {
+   "file": "parts/accessories/marble.png",
+   "icon": "icons/accessories/marble.png"
+  },
+  "seaGlass": {
+   "file": "parts/accessories/seaGlass.png",
+   "icon": "icons/accessories/seaGlass.png"
+  },
+  "pearl": {
+   "file": "parts/accessories/pearl.png",
+   "icon": "icons/accessories/pearl.png"
+  },
+  "clover": {
+   "file": "parts/accessories/clover.png",
+   "icon": "icons/accessories/clover.png"
+  },
+  "anchor": {
+   "file": "parts/accessories/anchor.png",
+   "icon": "icons/accessories/anchor.png"
+  }
+ },
+ "claws": {
+  "classic": {
+   "open": "parts/claws/classic_open.png",
+   "snap": "parts/claws/classic_snap.png",
+   "icon": "icons/claws/classic.png"
+  },
+  "king_pincer": {
+   "open": "parts/claws/king_pincer_open.png",
+   "snap": "parts/claws/king_pincer_snap.png",
+   "icon": "icons/claws/king_pincer.png"
+  },
+  "saw_lobster": {
+   "open": "parts/claws/saw_lobster_open.png",
+   "snap": "parts/claws/saw_lobster_snap.png",
+   "icon": "icons/claws/saw_lobster.png"
+  },
+  "hammer_fist": {
+   "open": "parts/claws/hammer_fist_open.png",
+   "snap": "parts/claws/hammer_fist_snap.png",
+   "icon": "icons/claws/hammer_fist.png"
+  },
+  "crystal_blade": {
+   "open": "parts/claws/crystal_blade_open.png",
+   "snap": "parts/claws/crystal_blade_snap.png",
+   "icon": "icons/claws/crystal_blade.png"
+  },
+  "snap": {
+   "open": "parts/claws/snap_open.png",
+   "snap": "parts/claws/snap_snap.png",
+   "icon": "icons/claws/snap.png"
+  }
+ },
+ "naked": "parts/shells/naked.png"
+}

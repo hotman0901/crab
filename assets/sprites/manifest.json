@@ -1,10 +1,3 @@
 {
-  "sprites": [
-    {
-      "id": "crab/stage0",
-      "file": "crab/stage0_anim.png",
-      "meta": "crab/stage0_anim.json"
-    },
-    "shell/conch"
-  ]
+  "sprites": []
 }
