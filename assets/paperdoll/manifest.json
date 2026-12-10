@@ -114,6 +114,15 @@
    "deep": "#9c335e",
    "out": "#47172e",
    "joint": "#6be0d6"
+  },
+  "ghost": {
+   "hi": "#eefffb",
+   "hi2": "#ffffff",
+   "mid": "#bdf0e6",
+   "sh": "#82c9c8",
+   "deep": "#4a8b99",
+   "out": "#143048",
+   "joint": "#b28cff"
   }
  },
  "animations": {
@@ -2325,6 +2334,10 @@
   "crown": {
    "file": "parts/shells/crown.png",
    "icon": "icons/shells/crown.png"
+  },
+  "barrel": {
+   "file": "parts/shells/barrel.png",
+   "icon": "icons/shells/barrel.png"
   }
  },
  "hats": {
@@ -2351,6 +2364,10 @@
   "sprout_leaf": {
    "file": "parts/hats/sprout_leaf.png",
    "icon": "icons/hats/sprout_leaf.png"
+  },
+  "captain_hat": {
+   "file": "parts/hats/captain_hat.png",
+   "icon": "icons/hats/captain_hat.png"
   }
  },
  "accessories": {
@@ -2405,6 +2422,26 @@
    "open": "parts/claws/snap_open.png",
    "snap": "parts/claws/snap_snap.png",
    "icon": "icons/claws/snap.png"
+  },
+  "cutlass": {
+   "open": "parts/claws/cutlass_open.png",
+   "snap": "parts/claws/cutlass_snap.png",
+   "icon": "icons/claws/cutlass.png"
+  },
+  "trident": {
+   "open": "parts/claws/trident_open.png",
+   "snap": "parts/claws/trident_snap.png",
+   "icon": "icons/claws/trident.png"
+  },
+  "anchor_hammer": {
+   "open": "parts/claws/anchor_hammer_open.png",
+   "snap": "parts/claws/anchor_hammer_snap.png",
+   "icon": "icons/claws/anchor_hammer.png"
+  },
+  "ghost_saber": {
+   "open": "parts/claws/ghost_saber_open.png",
+   "snap": "parts/claws/ghost_saber_snap.png",
+   "icon": "icons/claws/ghost_saber.png"
   }
  },
  "naked": "parts/shells/naked.png"
