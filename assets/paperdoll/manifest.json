@@ -141,6 +141,24 @@
    "deep": "#363f4c",
    "out": "#171c26",
    "joint": "#e0514a"
+  },
+  "frost": {
+   "hi": "#d8f3ff",
+   "hi2": "#ffffff",
+   "mid": "#9fd4ee",
+   "sh": "#6ba3d0",
+   "deep": "#3f6aa0",
+   "out": "#1f2f5c",
+   "joint": "#5f7fd0"
+  },
+  "aurora": {
+   "hi": "#a8ffd8",
+   "hi2": "#e0fff2",
+   "mid": "#4fd8b0",
+   "sh": "#3a94c0",
+   "deep": "#4a4fa8",
+   "out": "#231f5c",
+   "joint": "#c06ae0"
   }
  },
  "animations": {
@@ -2376,6 +2394,22 @@
   "geode": {
    "file": "parts/shells/geode.png",
    "icon": "icons/shells/geode.png"
+  },
+  "auroraShell": {
+   "file": "parts/shells/auroraShell.png",
+   "icon": "icons/shells/auroraShell.png"
+  },
+  "igloo": {
+   "file": "parts/shells/igloo.png",
+   "icon": "icons/shells/igloo.png"
+  },
+  "pinecone": {
+   "file": "parts/shells/pinecone.png",
+   "icon": "icons/shells/pinecone.png"
+  },
+  "iceCube": {
+   "file": "parts/shells/iceCube.png",
+   "icon": "icons/shells/iceCube.png"
   }
  },
  "hats": {
@@ -2442,6 +2476,22 @@
   "flame_hair": {
    "file": "parts/hats/flame_hair.png",
    "icon": "icons/hats/flame_hair.png"
+  },
+  "aurora_crown": {
+   "file": "parts/hats/aurora_crown.png",
+   "icon": "icons/hats/aurora_crown.png"
+  },
+  "yeti_hat": {
+   "file": "parts/hats/yeti_hat.png",
+   "icon": "icons/hats/yeti_hat.png"
+  },
+  "antlers": {
+   "file": "parts/hats/antlers.png",
+   "icon": "icons/hats/antlers.png"
+  },
+  "earmuffs": {
+   "file": "parts/hats/earmuffs.png",
+   "icon": "icons/hats/earmuffs.png"
   }
  },
  "accessories": {
@@ -2508,6 +2558,22 @@
   "fireScale": {
    "file": "parts/accessories/fireScale.png",
    "icon": "icons/accessories/fireScale.png"
+  },
+  "auroraStar": {
+   "file": "parts/accessories/auroraStar.png",
+   "icon": "icons/accessories/auroraStar.png"
+  },
+  "yetiFang": {
+   "file": "parts/accessories/yetiFang.png",
+   "icon": "icons/accessories/yetiFang.png"
+  },
+  "pineBell": {
+   "file": "parts/accessories/pineBell.png",
+   "icon": "icons/accessories/pineBell.png"
+  },
+  "snowman": {
+   "file": "parts/accessories/snowman.png",
+   "icon": "icons/accessories/snowman.png"
   }
  },
  "claws": {
@@ -2595,6 +2661,26 @@
    "open": "parts/claws/obsidian_dagger_open.png",
    "snap": "parts/claws/obsidian_dagger_snap.png",
    "icon": "icons/claws/obsidian_dagger.png"
+  },
+  "aurora_lance": {
+   "open": "parts/claws/aurora_lance_open.png",
+   "snap": "parts/claws/aurora_lance_snap.png",
+   "icon": "icons/claws/aurora_lance.png"
+  },
+  "ice_club": {
+   "open": "parts/claws/ice_club_open.png",
+   "snap": "parts/claws/ice_club_snap.png",
+   "icon": "icons/claws/ice_club.png"
+  },
+  "pine_branch": {
+   "open": "parts/claws/pine_branch_open.png",
+   "snap": "parts/claws/pine_branch_snap.png",
+   "icon": "icons/claws/pine_branch.png"
+  },
+  "ice_pick": {
+   "open": "parts/claws/ice_pick_open.png",
+   "snap": "parts/claws/ice_pick_snap.png",
+   "icon": "icons/claws/ice_pick.png"
   }
  },
  "naked": "parts/shells/naked.png"
